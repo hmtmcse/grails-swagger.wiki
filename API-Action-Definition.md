@@ -15,8 +15,10 @@
 
 1. **addResponseProperty:**
    * **params**
-     * **param1:**
+     * **name:**
+     * **alias:**
+     * **defaultValue:**
    * **return**
-     * **param1:**     
+     * **GsApiResponseProperty:**     
 1. **includeInResponse:**
 1. **addResponseProperty:**
