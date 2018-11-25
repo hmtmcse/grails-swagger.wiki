@@ -20,5 +20,6 @@
      * **defaultValue:**
    * **return**
      * **GsApiResponseProperty:**     
-1. **includeInResponse:**
-1. **addResponseProperty:**
+1. **includeAllPropertyToResponse:**
+1. **excludeFromResponse:**
+1. **includeAllThenExcludeFromResponse:**
