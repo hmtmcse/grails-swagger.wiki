@@ -1,0 +1,4 @@
+Student
+Department
+Course
+Teacher
