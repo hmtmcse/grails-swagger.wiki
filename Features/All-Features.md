@@ -1,4 +1,5 @@
 * GsApiActionDefinition
+  * customProcessor   
   * successResponseAsData   
   * includeInResponse   
   * excludeFromResponse   
@@ -16,16 +17,61 @@
     * includeAllPropertyToResponse
     
     
-* GsConfigHolder    
+* GsConfigHolder
+  * hostnameWithPort
+  * swaggerDefinitionUrl
+  * defaultItemsPerPage
+  * defaultSortColumn
+  * defaultSortOrder
+  * defaultResponseKey
+  * controllerStartWithDefault
+  * controllerCustomUrlRegexDefault
+  * defaultFailedMessage
+  * invalidRequestDefaultMessage
+  * invalidRequestTypeDefaultMessage
+  * multipleMatchInDetailsDefaultMessage
+  * requiredFieldMissingDefaultMessage
+  * invalidFieldDataDefaultMessage
+  * requestedConditionEmptyDefaultMessage
+  * javaToSwaggerDataType
 
 
-* GsApiResponseData  
+
+* GsApiResponseData 
+  * failed 
+  * failedWithDetails 
+  * successMessage 
+  * successResponse 
+  * successResponseWithTotal 
+  * processAPIResponse 
+  * toMap 
 
 
-* GsApiRequestProperty  
+
+* GsApiRequestProperty
+  * name
+  * alias
+  * dataType
+  * example
+  * description
+  * defaultValue
+  * customProcessor
+  * relationalEntity
 
 
 * GsApiResponseProperty  
+  * name
+  * alias
+  * dataType
+  * example
+  * description
+  * defaultValue
+  * customProcessor
+  * relationalEntity
+  * isRequired
+  * errorMessage
+  * isTypeCast
+
 
 
 
