@@ -29,7 +29,7 @@ paginations and others.
 3. **GsRestProcessor:** Every controller should have extend the **GsRestProcessor** Class, because this will allow to give access of
 build-in engine. such as **count, delete, update, details, list, create**. see the Details
 4. **GsApiActionDefinition:** This is main Part of this whole system, here we specify what types of parameter it will take in request,
-what will be the response output. **```new GsApiActionDefinition<Student>(Student)```** this basically a generic implementation, os if we define
+what will be the response output. ```new GsApiActionDefinition<Student>(Student)``` this basically a generic implementation, os if we define
 a API definition then we have to specify the domain name, actually it not mandatory. see details 
 
 
