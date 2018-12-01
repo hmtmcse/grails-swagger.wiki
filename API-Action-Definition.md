@@ -103,5 +103,6 @@ class ApiStudentV1Controller extends GsRestProcessor {
 <br>
 
 **Output**: if you got to /swaggerUi/index url then will able to see the Swagger UI
+![Grails Swagger Basic View](https://raw.githubusercontent.com/wiki/hmtmcse/grails-swagger/images/swagger-basic-view.png "Basic View")
 
 
