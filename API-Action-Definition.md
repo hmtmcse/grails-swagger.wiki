@@ -21,48 +21,87 @@ class Student {
 
 **In Controller** 
 ```groovy
-class ApiStudentV2Controller extends GsRestProcessor {
-
-    StudentApiDefinitionService studentApiDefinitionService
-
+class ApiStudentV1Controller extends GsRestProcessor {
 
     def postCreate(){
-        return create(studentApiDefinitionService.createStudent())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.addRequestProperty("name")
+        definition.addRequestProperty("email")
+        definition.addRequestProperty("password")
+        definition.addRequestProperty("identification")
+        definition.addResponseProperty("uuid")
+        definition.successResponseAsData()
+        return create(definition)
     }
 
+
     def getList(){
-        return list(studentApiDefinitionService.list())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.includeAllPropertyToResponse()
+        definition.addRelationalEntityResponse("department")
+        definition.reResponseData().addResponseProperty("displayName")
+        definition.reResponseData().addResponseProperty("uuid")
+        definition.successResponseAsData()
+        return list(definition)
     }
 
 
     def postList(){
-        return list(studentApiDefinitionService.list())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.includeAllPropertyToResponse()
+        definition.addRelationalEntityResponse("department")
+        definition.reResponseData().addResponseProperty("displayName")
+        definition.reResponseData().addResponseProperty("uuid")
+        definition.successResponseAsData()
+        return list(definition)
     }
 
     def getDetails(){
-        return details(studentApiDefinitionService.details())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.includeInResponse(["name", "email", "id"])
+        definition.addResponseProperty("identification")
+        definition.addResponseProperty("uuid")
+        definition.successResponseAsData()
+        return details(definition)
     }
 
     def postDetails(){
-        return details(studentApiDefinitionService.details())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.includeInResponse(["name", "email", "id"])
+        definition.addResponseProperty("identification")
+        definition.addResponseProperty("uuid")
+        definition.successResponseAsData()
+        return details(definition)
     }
 
 
     def postUpdate(){
-        return update(studentApiDefinitionService.update())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.addRequestProperty("email")
+        definition.addRequestProperty("name")
+        definition.successResponseFormat = GsApiResponseData.successMessage("Successfully Updated")
+        return update(definition)
     }
 
 
     def deleteDelete(){
-        return delete(studentApiDefinitionService.delete())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        definition.successResponseFormat = GsApiResponseData.successMessage("Successfully Deleted")
+        return delete(definition)
     }
 
-    def getSaveCustomData(){
-        return customProcessor(studentApiDefinitionService.custom())
-    }
 
     def getCount(){
-        return count(studentApiDefinitionService.count())
+        GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+        return count(definition)
     }
 }
 ```
+
+
+
+<br>
+
+**Output**: if you got to /swaggerUi/index url then will able to see the Swagger UI
+
+
