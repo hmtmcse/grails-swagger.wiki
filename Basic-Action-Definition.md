@@ -17,6 +17,23 @@ class Student {
 }
 ```
 
+<br> <br>
+
+## Let's see the Controller Actions:
+
+1. **Controller Name Convention:** (ApiStudentV1Controller) start with **Api** (configurable) then will be the controller name
+after that will be api version **(V1 / V2 / Vx)** then the regular controller name.
+2. **Action Name:** It must be start with **(get / post / delete / put)** this specifying what type of **HTTP method** will accept
+after that will be the action name. Example: **postList** this action will accept only the post request. will allow some of filter 
+paginations and others.
+3. **GsRestProcessor:** Every controller should have extend the **GsRestProcessor** Class, because this will allow to give access of
+build-in engine. such as **count, delete, update, details, list, create**. see the Details
+4. **GsApiActionDefinition:** This is main Part of this whole system, here we specify what types of parameter it will take in request,
+what will be the response output. **new GsApiActionDefinition<Student>(Student)** this basically a generic implementation, os if we define
+a API definition then we have to specify the domain name, actually it not mandatory. see details 
+
+
+
 <br>
 
 **In Controller** 
@@ -99,20 +116,6 @@ class ApiStudentV1Controller extends GsRestProcessor {
 ```
 
 
-<br> <br>
-
-### Let's see the Controller Actions:
-
-1. **Controller Name Convention:** (ApiStudentV1Controller) start with **Api** (configurable) then will be the controller name
-after that will be api version **(V1 / V2 / Vx)** then the regular controller name.
-2. **Action Name:** It must be start with **(get / post / delete / put)** this specifying what type of **HTTP method** will accept
-after that will be the action name. Example: **postList** this action will accept only the post request. will allow some of filter 
-paginations and others.
-3. **GsRestProcessor:** Every controller should have extend the **GsRestProcessor** Class, because this will allow to give access of
-build-in engine. such as **count, delete, update, details, list, create**. see the Details
-4. **GsApiActionDefinition:** This is main Part of this whole system, here we specify what types of parameter it will take in request,
-what will be the response output. **new GsApiActionDefinition<Student>(Student)** this basically a generic implementation, os if we define
-a API definition then we have to specify the domain name, actually it not mandatory. see details 
 
 
 
