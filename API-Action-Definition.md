@@ -99,9 +99,13 @@ class ApiStudentV1Controller extends GsRestProcessor {
 ```
 
 
-<br> <br> <br>
+<br> <br>
 
-**Let's see the Controller Actions:**
+### Let's see the Controller Actions:
+
+1. **Controller Name Convention:** (ApiStudentV1Controller) start with **Api** (configurable) then will be the controller name
+after that will be api version **(V1 / V2 / Vx)** then the regular controller name.
+2. **Action Name** 
 
 
 
