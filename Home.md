@@ -1,4 +1,5 @@
-## Bismillahir Rahmanir Rahim. Let's start the documentation of Grails Swagger.
+## Bismillahir Rahmanir Rahim.
+Let's start the documentation of Grails Swagger.
 
 
 ### Steps of Configuration and Definition
