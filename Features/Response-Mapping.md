@@ -12,32 +12,29 @@ It will help to include by list
 
 <br><br>
 
-1. **includeInResponse(```List<String> fields```):**  It will help to include by list
-   * return: GsApiActionDefinition
-   * example:
-   ```groovy
-       GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
-       definition.includeInResponse(["nationalIdNumber", "name", "email"])
-       definition.successResponseAsData()
-   ```
-2. **includeAllPropertyToResponse():** It will add all of domain properties to response
-   * return: GsApiActionDefinition
-   * example
-   ```groovy
-       GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
-       definition.includeAllPropertyToResponse()
-       definition.successResponseAsData()
-   ```
+### includeAllPropertyToResponse()
+It will add all of domain properties to response
+* return: GsApiActionDefinition
+* example
+```groovy
+   GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+   definition.includeAllPropertyToResponse()
+   definition.successResponseAsData()
+```
+
     
-3. **excludeFromResponse(```List<String> fields```) :** It helpful if we want to exclude properties after add all properties in response
-   * return: GsApiActionDefinition
-   * example:
-   ```groovy
-       GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
-       definition.includeAllPropertyToResponse()
-       definition.excludeFromResponse(["password", "id", "lastUpdated", "dateCreated"])
-       definition.successResponseAsData()
-   ```
+<br><br>    
+### excludeFromResponse(```List<String> fields```)    
+It helpful if we want to exclude properties after add all properties in response
+* return: GsApiActionDefinition
+* example:
+```groovy
+   GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
+   definition.includeAllPropertyToResponse()
+   definition.excludeFromResponse(["password", "id", "lastUpdated", "dateCreated"])
+   definition.successResponseAsData()
+```
+ 
  
 4. **includeAllThenExcludeFromResponse(```List<String> fields```):** This function basically combination of **includeAllPropertyToResponse:** then **excludeFromResponse:**
    * return: GsApiActionDefinition
