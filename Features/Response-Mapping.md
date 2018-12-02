@@ -1,13 +1,16 @@
 ### includeInResponse(```List<String> fields```)
 It will help to include by list
-* return: GsApiActionDefinition
-* example:
+* **return**: GsApiActionDefinition
+* **example**:
 ```groovy
    GsApiActionDefinition definition = new GsApiActionDefinition<Student>(Student)
    definition.includeInResponse(["nationalIdNumber", "name", "email"])
    definition.successResponseAsData()
 ```
 
+
+
+<br><br>
 
 1. **includeInResponse(```List<String> fields```):**  It will help to include by list
    * return: GsApiActionDefinition
