@@ -1,5 +1,4 @@
 1. **includeInResponse(```List<String> fields```):**  It will help to include by list
-   * params: ```List<String>```
    * return: GsApiActionDefinition
    * example:
    ```groovy
@@ -11,7 +10,6 @@
    * return:
     
 3. **excludeFromResponse(```List<String> fields```) :** It helpful if we want to exclude properties after add all properties in response
-   * params: ```List<String>```
    * return: GsApiActionDefinition
    * example:
    ```groovy
